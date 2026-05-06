@@ -1,6 +1,7 @@
 {
   "images" : [
     {
+      "filename" : "6c7f6e48a43ae0e27594c878489e945f22934926328ea4e1b802916ea1e8c5e4.jpg",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"
@@ -12,6 +13,7 @@
           "value" : "dark"
         }
       ],
+      "filename" : "6c7f6e48a43ae0e27594c878489e945f22934926328ea4e1b802916ea1e8c5e4 1.jpg",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"
@@ -23,6 +25,7 @@
           "value" : "tinted"
         }
       ],
+      "filename" : "6c7f6e48a43ae0e27594c878489e945f22934926328ea4e1b802916ea1e8c5e4 2.jpg",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"
